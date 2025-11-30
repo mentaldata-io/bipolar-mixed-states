@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bipolar Mixed States Synthetic Dataset v1.0 | MentalData.io</title>
+    <!-- Adobe Fonts (Typekit) -->
+    <link rel="stylesheet" href="https://use.typekit.net/veo8xkm.css">
+    <style>
+        :root {
+            --primary: #0f2942;
+            --secondary: #1e6b6b;
+            --accent: #c9a227;
+            --gray: #3d4852;
+            --light-gray: #f7f9fc;
+            --white: #ffffff;
+            --success: #2d8659;
+            --warning: #b8860b;
+            --text-dark: #1a1a2e;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "freight-display-pro", Georgia, "Times New Roman", serif;
+            line-height: 1.75;
+            color: var(--text-dark);
+            background: var(--light-gray);
+            font-weight: 400;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: var(--white);
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-family: "freight-big-pro", Georgia, serif;
+            font-size: 3rem;
+            margin-bottom: 15px;
+            font-weight: 400;
+            letter-spacing: 0.02em;
+        }
+
+        header .subtitle {
+            font-family: "republic-web", Georgia, serif;
+            font-size: 1.3rem;
+            opacity: 0.9;
+            font-weight: 400;
+            letter-spacing: 0.03em;
+        }
+
+        .badge-container {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .badge-privacy { background: var(--success); color: white; }
+        .badge-version { background: var(--secondary); color: white; }
+        .badge-license { background: var(--gray); color: white; }
+
+        .main-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+            padding: 40px 20px;
+        }
+
+        @media (max-width: 768px) {
+            .main-content {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            margin-bottom: 20px;
+        }
+
+        .card h2 {
+            font-family: "freight-big-pro", Georgia, serif;
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin-bottom: 18px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid var(--accent);
+            font-weight: 400;
+            letter-spacing: 0.01em;
+        }
+
+        .card h3 {
+            font-family: "republic-web", Georgia, serif;
+            color: var(--secondary);
+            font-size: 1.15rem;
+            margin: 18px 0 12px;
+            font-weight: 600;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid var(--light-gray);
+        }
+
+        th {
+            font-family: "aglet-slab", "Segoe UI", sans-serif;
+            background: var(--primary);
+            color: var(--white);
+            font-weight: 500;
+            font-size: 0.9rem;
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+        }
+
+        tr:hover {
+            background: var(--light-gray);
+        }
+
+        .file-list {
+            list-style: none;
+        }
+
+        .file-list li {
+            padding: 12px 15px;
+            border-bottom: 1px solid var(--light-gray);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .file-list li:hover {
+            background: var(--light-gray);
+        }
+
+        .file-list a {
+            color: var(--secondary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .file-list a:hover {
+            text-decoration: underline;
+        }
+
+        .file-size {
+            color: var(--gray);
+            font-size: 0.85rem;
+        }
+
+        .file-icon {
+            margin-right: 10px;
+        }
+
+        .download-section {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: var(--white);
+            padding: 40px;
+            border-radius: 16px;
+            text-align: center;
+            margin-bottom: 25px;
+            box-shadow: 0 8px 24px rgba(15, 41, 66, 0.2);
+        }
+
+        .download-section h2 {
+            font-family: "freight-big-pro", Georgia, serif;
+            border-bottom: none;
+            color: var(--white);
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--primary);
+            padding: 16px 48px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-family: "aglet-slab", "Segoe UI", sans-serif;
+            font-weight: 500;
+            font-size: 1.1rem;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+            letter-spacing: 0.02em;
+        }
+
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(201, 162, 39, 0.4);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 15px;
+            background: var(--light-gray);
+            border-radius: 8px;
+        }
+
+        .stat-value {
+            font-family: "freight-big-pro", Georgia, serif;
+            font-size: 2.2rem;
+            font-weight: 400;
+            color: var(--primary);
+        }
+
+        .stat-label {
+            font-family: "aglet-slab", "Segoe UI", sans-serif;
+            font-size: 0.8rem;
+            color: var(--gray);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-top: 5px;
+        }
+
+        .notice {
+            background: #fff3cd;
+            border-left: 4px solid var(--warning);
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px 30px;
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        .footer p {
+            font-family: "republic-web", Georgia, serif;
+        }
+
+        .footer a {
+            color: var(--accent);
+            text-decoration: none;
+            transition: opacity 0.2s;
+        }
+
+        .footer a:hover {
+            opacity: 0.8;
+        }
+
+        .footer strong {
+            font-family: "freight-big-pro", Georgia, serif;
+            font-weight: 400;
+            font-size: 1.2rem;
+        }
+
+        .privacy-badges {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 15px 0;
+        }
+
+        .privacy-badge {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 15px;
+            background: var(--light-gray);
+            border-radius: 8px;
+        }
+
+        .privacy-badge.pass {
+            border-left: 4px solid var(--success);
+        }
+
+        .check-icon { color: var(--success); }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Bipolar Mixed States Synthetic Dataset</h1>
+        <p class="subtitle">Research-Grade Synthetic Mental Health Data | Version 1.0</p>
+        <div class="badge-container">
+            <span class="badge badge-privacy">k-anonymity: k=12</span>
+            <span class="badge badge-privacy">DP: &epsilon; < 0.8</span>
+            <span class="badge badge-version">v1.0.0</span>
+            <span class="badge badge-license">CC BY-NC 4.0</span>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="main-content">
+            <div class="left-column">
+                <div class="download-section">
+                    <h2>Download Complete Package</h2>
+                    <p>High-fidelity synthetic dataset with privacy guarantees</p>
+                    <a href="bipolar-mixed-states-v1.0.zip" class="download-btn">
+                        Download ZIP (9.3 MB)
+                    </a>
+                </div>
+
+                <div class="card">
+                    <h2>Dataset Overview</h2>
+                    <p>High-fidelity synthetic longitudinal dataset modeling <strong>bipolar disorder with mixed features</strong> (ICD-10: F31.6x). Generated using CTGAN with differential privacy guarantees for ML/AI research, clinical decision support development, and educational purposes.</p>
+
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-value">800</div>
+                            <div class="stat-label">Patients</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">5,550</div>
+                            <div class="stat-label">Observations</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">35</div>
+                            <div class="stat-label">Variables</div>
+                        </div>
+                    </div>
+
+                    <div class="notice">
+                        <strong>Note:</strong> This is fully synthetic data - no real patients were used. Suitable for research and education only.
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2>Reports & Documentation</h2>
+                    <p>Professional PDF reports demonstrating data quality and methodology:</p>
+                    <ul class="file-list">
+                        <li>
+                            <a href="REPORTS/01_Executive_Summary.pdf">
+                                <span class="file-icon">&#128196;</span>
+                                Executive Summary
+                            </a>
+                            <span class="file-size">~100 KB</span>
+                        </li>
+                        <li>
+                            <a href="REPORTS/02_Statistical_Analysis_Report.pdf">
+                                <span class="file-icon">&#128202;</span>
+                                Statistical Analysis Report
+                            </a>
+                            <span class="file-size">~200 KB</span>
+                        </li>
+                        <li>
+                            <a href="REPORTS/03_Privacy_Guarantees_Report.pdf">
+                                <span class="file-icon">&#128274;</span>
+                                Privacy Guarantees Report
+                            </a>
+                            <span class="file-size">~150 KB</span>
+                        </li>
+                        <li>
+                            <a href="REPORTS/04_Clinical_Validation_Report.pdf">
+                                <span class="file-icon">&#129657;</span>
+                                Clinical Validation Report
+                            </a>
+                            <span class="file-size">~150 KB</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h2>Sample Data Preview</h2>
+                    <p>Evaluate data structure before downloading the full package:</p>
+                    <ul class="file-list">
+                        <li>
+                            <a href="SAMPLE_DATA/sample_preview.csv">
+                                <span class="file-icon">&#128451;</span>
+                                sample_preview.csv (100 rows)
+                            </a>
+                            <span class="file-size">~15 KB</span>
+                        </li>
+                        <li>
+                            <a href="SAMPLE_DATA/README.md">
+                                <span class="file-icon">&#128203;</span>
+                                README.md
+                            </a>
+                            <span class="file-size">~3 KB</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="right-column">
+                <div class="card">
+                    <h2>Privacy Guarantees</h2>
+                    <div class="privacy-badges">
+                        <div class="privacy-badge pass">
+                            <span class="check-icon">&#10003;</span>
+                            <span>k-Anonymity (k=12)</span>
+                        </div>
+                        <div class="privacy-badge pass">
+                            <span class="check-icon">&#10003;</span>
+                            <span>Diff. Privacy (&epsilon;<0.8)</span>
+                        </div>
+                        <div class="privacy-badge pass">
+                            <span class="check-icon">&#10003;</span>
+                            <span>MIA Resistant (0.52)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2>Key Features</h2>
+                    <h3>Clinical Scales</h3>
+                    <ul>
+                        <li>YMRS (Mania): Mean 29.6</li>
+                        <li>HAM-D (Depression): Mean 18.1</li>
+                        <li>GAF (Function): Mean 44.6</li>
+                    </ul>
+
+                    <h3>Unique Features</h3>
+                    <ul>
+                        <li>Identity Crisis (38.8%)</li>
+                        <li>Sleep Aversion (65.1%)</li>
+                        <li>Stimulant Misuse (39.2%)</li>
+                        <li>Polypharmacy (27.9%)</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h2>Data Formats</h2>
+                    <table>
+                        <tr><th>Format</th><th>Use Case</th></tr>
+                        <tr><td>CSV</td><td>Universal</td></tr>
+                        <tr><td>Parquet</td><td>Python/R</td></tr>
+                        <tr><td>SQLite</td><td>SQL queries</td></tr>
+                        <tr><td>FHIR R4</td><td>Healthcare</td></tr>
+                        <tr><td>CDISC ODM</td><td>Clinical trials</td></tr>
+                        <tr><td>Stata DTA</td><td>Statistical</td></tr>
+                        <tr><td>REDCap</td><td>Research</td></tr>
+                    </table>
+                </div>
+
+                <div class="card">
+                    <h2>License</h2>
+                    <p><strong>CC BY-NC 4.0</strong></p>
+                    <p>Attribution-NonCommercial</p>
+                    <p style="margin-top: 10px; font-size: 0.9rem;">
+                        For commercial licensing, contact us at <a href="mailto:contact@mentaldata.io">contact@mentaldata.io</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p><strong>MentalData.io</strong> | Research-Grade Synthetic Mental Health Data</p>
+        <p style="margin-top: 10px;">
+            <a href="https://mentaldata.io">Website</a> |
+            <a href="mailto:contact@mentaldata.io">Contact</a>
+        </p>
+        <p style="margin-top: 15px; opacity: 0.7; font-size: 0.85rem;">
+            &copy; 2024-2025 MentalData.io. All rights reserved.
+        </p>
+    </footer>
+</body>
+</html>

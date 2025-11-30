@@ -1,0 +1,98 @@
+patient_id,age,sex,diagnosis,ymrs,hamd,madrs,cgi_bp,bprs,gaf,phq9,identity_crisis,identity_crisis_severity,sleep_aversion,average_sleep_hours,stimulant_misuse,polypharmacy_conflict,adverse_events
+178,53,F,F31.60,15.1,25.2,34.8,3.4,52.4,24.8,17.8,True,8.4,False,7.5,False,False,Weight gain
+123,55,M,F31.60,44.6,13.9,34.3,3.8,54.5,28.3,14.8,False,0.0,True,3.8,True,True,Sedation;Tremor
+42,41,M,F31.60,28.0,16.0,50.1,5.7,47.6,53.1,20.2,False,0.0,False,7.5,False,False,Sedation
+122,24,Other,F31.60,33.2,14.1,23.9,4.6,24.0,19.4,12.6,True,8.7,True,4.0,True,True,Tremor;Weight gain
+219,21,M,F31.60,19.8,8.0,0.0,2.5,35.9,61.6,5.7,True,5.9,True,4.8,True,False,Polyuria;Tremor;Weight gain
+229,32,Other,F31.60,31.1,25.2,0.6,4.5,35.7,60.7,14.5,True,6.4,True,4.8,True,True,Tremor
+78,27,F,F31.60,33.7,38.6,36.0,2.6,99.5,25.7,19.0,False,0.0,True,3.7,False,False,Tremor
+50,61,M,F31.60,46.9,23.0,0.0,3.9,92.8,49.6,13.5,True,4.5,True,3.5,True,True,Polyuria;Weight gain
+177,21,M,F31.60,42.4,30.1,1.0,4.6,24.0,65.1,17.5,True,7.2,True,3.6,True,True,Dry mouth
+206,51,F,F31.60,35.4,26.2,50.1,3.3,96.2,63.0,19.5,False,0.0,True,4.1,True,True,Sedation;Dizziness
+116,61,Other,F31.60,46.9,27.9,50.1,6.1,95.3,27.3,18.5,True,7.9,True,4.3,True,True,Sedation;Dry mouth;Weight gain
+170,47,F,F31.60,13.8,13.8,20.8,5.0,121.7,43.3,17.5,False,0.0,False,7.5,False,False,Polyuria;Tremor
+154,50,F,F31.60,27.6,8.0,6.7,2.3,27.0,48.3,8.6,True,3.9,False,7.5,False,False,
+230,55,M,F31.60,40.5,21.7,0.0,1.0,136.6,80.7,15.1,True,7.9,True,3.7,True,True,Sedation;Increased appetite
+146,61,F,F31.60,37.4,25.1,29.3,6.7,39.2,54.6,24.0,False,0.0,False,7.5,False,False,Sedation;Dry mouth;Weight gain
+26,21,M,F31.60,37.1,9.4,0.0,4.0,36.2,70.5,9.4,False,0.0,True,2.9,False,False,Sedation
+16,61,F,F31.60,28.0,14.3,28.1,3.4,38.8,49.8,17.4,False,0.0,True,4.4,False,False,Nausea;Tremor
+59,21,F,F31.60,42.7,10.5,38.3,4.1,101.7,31.0,11.3,True,8.3,True,2.9,True,True,Sedation;Hyperprolactinemia
+9,21,F,F31.60,19.1,8.0,45.9,2.8,67.2,49.9,16.6,True,7.9,True,6.4,False,False,Thirst;Nausea;Tremor
+219,51,F,F31.60,35.1,26.7,10.1,4.7,62.0,41.3,13.0,True,6.6,True,5.8,False,False,Polyuria;Tremor;Weight gain
+15,49,F,F31.60,21.8,30.5,26.0,6.1,136.6,89.0,11.7,False,0.0,True,5.1,True,True,Nausea;Hair loss;Tremor;Weight gain
+116,57,M,F31.60,39.4,8.0,32.6,5.1,84.0,27.1,19.2,False,0.0,True,5.2,True,False,Sedation;Dry mouth;Weight gain
+155,42,Other,F31.60,8.7,8.0,50.1,3.4,24.0,72.1,10.3,False,0.0,False,7.5,False,False,Sedation;Tremor
+54,31,F,F31.60,36.9,8.0,0.0,3.7,27.2,17.0,14.1,False,0.0,True,5.0,False,False,Sedation;Tremor;Weight gain;Dizziness
+135,49,F,F31.60,18.3,16.8,26.5,6.3,86.2,35.2,17.9,True,4.5,True,5.4,False,False,Weight gain;Nausea;Thirst;Sedation;Polyuria;Tremor
+232,61,M,F31.60,46.9,8.2,45.1,5.0,65.0,52.4,18.0,False,0.0,True,3.6,True,False,Sedation;Tremor;Weight gain;Dizziness
+148,61,F,F31.60,40.8,34.1,46.0,6.7,111.9,17.0,25.7,False,0.0,True,3.2,False,False,Metabolic syndrome;Sedation;Increased appetite
+127,24,F,F31.60,46.9,8.0,23.7,2.9,67.7,60.6,10.5,True,6.1,True,2.7,True,True,Sedation;Dizziness;Increased appetite;Weight gain
+188,61,F,F31.60,44.3,16.3,21.9,5.4,136.6,50.8,14.3,False,0.0,True,5.1,True,True,
+238,61,F,F31.60,23.3,8.0,19.0,3.7,67.8,40.4,16.2,False,0.0,False,7.5,False,False,Polyuria;Tremor
+30,31,F,F31.60,29.3,12.9,26.6,3.7,24.0,54.0,9.5,False,0.0,True,4.7,True,True,Increased appetite
+293,35,F,F31.61,35.8,8.8,41.1,4.9,65.2,27.1,18.6,False,0.0,True,4.5,True,True,
+271,58,F,F31.61,23.3,37.2,33.2,6.7,76.3,66.9,16.6,False,0.0,True,4.3,False,False,Sedation;Weight gain
+281,61,M,F31.61,40.3,8.0,46.5,2.9,60.9,89.0,12.2,False,0.0,True,3.1,False,False,Dizziness;EPS;Weight gain
+267,61,F,F31.61,36.7,38.3,50.1,4.9,136.6,17.0,19.2,False,0.0,True,4.2,True,False,Tremor
+294,51,F,F31.61,16.0,10.8,50.1,3.9,37.7,17.0,8.9,False,0.0,False,7.5,False,False,Metabolic syndrome;Increased appetite
+305,42,F,F31.61,41.1,8.0,8.2,3.2,24.0,21.6,7.6,True,4.0,True,3.1,True,True,Tremor
+302,44,F,F31.61,26.0,8.0,13.5,3.5,45.9,40.7,19.7,True,3.9,False,7.5,False,False,Weight gain
+273,61,F,F31.61,46.9,8.0,50.1,6.7,86.0,43.5,20.4,False,0.0,True,4.4,False,False,Weight gain;Nausea;EPS;Hyperprolactinemia;Polyuria;Tremor
+299,52,F,F31.61,18.1,33.7,50.1,6.7,24.0,22.3,22.0,False,0.0,False,7.5,False,False,Metabolic syndrome;Increased appetite;Tremor;Weight gain
+335,61,F,F31.61,41.6,8.0,50.1,4.0,105.9,17.0,19.1,False,0.0,True,3.0,True,True,Hair loss
+297,25,F,F31.61,37.0,38.6,7.7,5.6,126.0,17.0,16.7,True,9.6,True,4.0,True,False,Hyperprolactinemia;Sedation;Nausea;EPS
+325,42,M,F31.61,9.7,31.6,0.5,4.6,28.9,33.3,14.0,False,0.0,False,7.5,False,False,
+400,38,M,F31.62,33.8,36.9,11.8,4.5,81.9,73.4,20.4,True,9.4,True,3.9,True,True,Metabolic syndrome;Increased appetite
+448,61,F,F31.62,36.7,24.0,50.1,3.7,95.6,17.0,12.4,False,0.0,True,4.5,True,True,
+419,35,Other,F31.62,18.3,8.0,0.2,3.9,87.0,17.0,6.2,True,4.0,False,7.5,False,False,Sedation;Increased appetite;Tremor;Weight gain
+405,51,Other,F31.62,22.7,8.0,18.4,2.3,24.0,46.2,10.7,False,0.0,True,4.6,True,True,Sedation;Increased appetite
+354,57,M,F31.62,30.2,9.1,28.1,4.8,65.9,30.1,21.1,False,0.0,True,5.3,True,True,
+413,23,M,F31.62,37.8,8.0,0.0,4.0,51.0,78.0,9.3,False,0.0,True,4.2,True,True,Sedation;Tremor
+378,56,M,F31.62,44.8,8.0,20.0,4.5,76.5,39.3,20.8,True,3.6,True,3.2,True,True,Metabolic syndrome;Sedation
+410,43,M,F31.62,15.8,22.2,50.1,6.7,34.9,38.1,6.4,False,0.0,True,6.1,True,True,
+365,42,F,F31.62,13.5,24.7,40.0,3.5,24.0,73.2,12.4,False,0.0,False,7.5,False,False,
+452,61,F,F31.62,27.4,17.3,0.0,6.7,110.1,21.8,15.0,True,7.6,False,7.5,False,False,
+428,46,Other,F31.62,21.1,8.0,32.4,5.0,75.5,38.5,17.6,False,0.0,True,6.3,True,True,Weight gain
+446,61,M,F31.62,32.3,38.6,50.1,6.7,68.8,17.0,21.4,False,0.0,False,7.5,False,False,Nausea
+372,35,M,F31.62,18.9,8.0,8.7,3.2,31.5,75.9,18.0,False,0.0,False,7.5,False,False,Thirst;Polyuria;Nausea;Tremor
+417,61,M,F31.62,35.7,30.6,50.1,4.0,72.0,36.4,11.2,False,0.0,True,3.9,True,True,Sedation;Tremor;Weight gain
+410,47,M,F31.62,46.9,8.0,0.0,3.0,98.4,43.8,8.9,False,0.0,True,4.4,False,False,
+496,40,M,F31.62,43.5,34.8,44.3,6.7,42.0,34.5,23.1,False,0.0,True,3.7,True,True,Tremor
+438,37,F,F31.62,31.3,11.9,50.1,3.8,91.0,64.6,12.9,False,0.0,True,5.2,False,False,Tremor
+419,21,M,F31.62,46.9,38.6,20.9,4.7,24.6,60.0,16.0,True,6.2,True,2.4,True,True,Sedation;Increased appetite;Tremor;Weight gain
+543,46,M,F31.63,44.7,38.6,35.0,6.7,109.4,25.9,21.7,True,10.0,False,7.5,False,False,Sedation;Dry mouth;EPS;Weight gain
+521,52,F,F31.63,44.6,8.0,0.0,3.0,26.0,36.2,8.2,False,0.0,False,7.5,False,False,
+531,61,M,F31.63,27.5,9.2,50.1,6.7,87.4,25.8,9.8,True,8.1,True,4.9,True,True,
+517,56,F,F31.63,19.8,33.5,48.3,4.1,100.5,81.7,19.3,False,0.0,False,7.5,False,False,Sedation;Dry mouth;Weight gain
+544,60,F,F31.63,9.6,8.0,8.6,3.1,37.9,21.6,17.4,False,0.0,False,7.5,False,False,Sedation;Dry mouth;Weight gain
+555,25,F,F31.63,43.0,8.0,4.2,3.3,75.1,40.0,7.2,True,5.7,True,2.9,True,False,Metabolic syndrome
+552,21,M,F31.63,41.2,13.3,10.9,6.7,35.7,54.0,13.4,True,8.2,True,2.7,False,False,Thirst;Tremor
+523,57,F,F31.63,29.8,8.0,27.4,5.9,87.8,37.4,5.4,False,0.0,True,3.6,True,True,Polyuria;Tremor;Dizziness
+549,25,F,F31.63,33.9,8.0,17.8,2.3,24.5,64.9,16.3,True,8.2,True,4.0,True,False,Tremor
+585,21,F,F31.63,30.6,20.5,20.8,4.8,113.9,43.2,7.5,True,4.3,True,5.0,False,False,Nausea;Tremor
+547,61,M,F31.63,33.9,38.6,50.1,5.6,55.5,33.4,15.7,False,0.0,True,6.0,False,False,Nausea
+575,26,F,F31.63,28.3,8.0,37.0,4.0,24.0,40.9,25.7,False,0.0,True,5.7,False,False,Sedation;Thirst
+622,57,F,F31.64,41.4,8.0,32.0,2.4,46.2,31.6,18.7,False,0.0,True,4.0,True,False,Sedation;Increased appetite;Weight gain
+671,61,F,F31.64,28.1,8.0,50.1,5.1,136.6,17.0,18.7,False,0.0,True,4.5,False,False,
+656,57,F,F31.64,39.9,24.9,20.0,5.1,24.0,24.3,7.0,False,0.0,True,4.7,False,False,Sedation;Dry mouth;Weight gain
+622,58,F,F31.64,34.5,17.1,50.1,5.2,24.0,29.2,25.7,True,4.5,False,7.5,False,False,Sedation;Increased appetite;Weight gain
+645,45,F,F31.64,38.4,25.2,29.5,2.6,71.6,32.6,12.1,False,0.0,True,4.9,True,True,Nausea
+630,43,M,F31.64,28.0,9.5,0.0,3.5,63.5,51.6,21.0,False,0.0,True,4.0,True,True,Tremor
+633,21,Other,F31.64,35.8,8.0,0.0,3.6,39.0,51.5,10.7,False,0.0,True,4.6,True,True,Thirst;Polyuria;Tremor;Weight gain
+641,58,M,F31.64,36.2,28.4,30.7,3.3,31.5,36.7,9.0,False,0.0,True,4.4,True,False,Tremor
+642,44,F,F31.64,40.3,8.0,3.2,5.2,24.0,53.6,17.1,False,0.0,True,4.4,False,False,Dizziness;Dry mouth;Weight gain;Thirst;Polyuria
+650,42,M,F31.64,38.7,8.0,46.1,6.2,31.8,56.8,15.0,False,0.0,True,4.5,False,False,Increased appetite;Weight gain
+696,50,M,F31.64,38.1,8.0,0.0,5.3,64.6,89.0,11.8,True,5.6,True,4.2,False,False,Nausea;Tremor;Weight gain
+646,21,M,F31.64,24.0,18.7,11.7,4.8,40.3,56.0,10.5,False,0.0,False,7.5,False,False,Sedation;Hyperprolactinemia
+741,60,M,F31.75,7.0,7.0,42.3,5.9,58.7,55.4,20.0,True,4.0,False,7.5,False,False,
+717,59,Other,F31.75,7.0,0.0,50.1,6.7,111.4,17.4,20.4,False,0.0,False,7.5,False,False,Sedation;Dizziness
+717,49,F,F31.75,7.0,7.0,31.9,5.4,93.0,17.0,12.5,False,0.0,False,7.5,False,False,Sedation;Dizziness
+706,61,Other,F31.75,7.0,7.0,41.8,6.6,83.7,25.9,8.2,False,0.0,False,7.5,False,False,Thirst
+718,22,M,F31.75,7.0,2.7,19.7,4.1,44.5,35.0,25.7,False,0.0,False,7.5,False,False,Tremor;Weight gain
+734,59,M,F31.75,7.0,0.0,33.1,4.7,52.3,50.9,16.4,True,5.9,False,7.5,False,False,
+778,61,F,F31.89,46.9,26.6,43.2,6.7,91.8,48.7,18.8,True,8.4,True,3.3,True,True,Sedation
+772,41,F,F31.89,35.8,0.0,31.3,5.1,68.7,17.0,21.6,False,0.0,True,3.6,False,False,Thirst;Tremor
+782,39,M,F31.89,34.9,23.7,0.0,2.7,24.0,36.1,12.9,False,0.0,True,4.1,False,False,
+780,47,M,F31.89,24.3,3.7,0.0,3.3,24.0,17.0,7.7,True,4.0,False,7.5,False,False,
+796,40,F,F31.89,22.9,38.6,17.5,6.4,89.3,17.0,19.8,True,5.5,True,4.9,False,False,Tremor
+798,57,M,F31.89,42.5,32.9,50.1,2.7,61.0,58.5,21.3,False,0.0,True,3.0,True,True,Sedation;Dizziness;Increased appetite
